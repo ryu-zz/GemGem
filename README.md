@@ -17,9 +17,9 @@
 > 연구·교육용 프로토타입이며 치료를 결정하거나 처방하지 않습니다.
 
 ## 시연 영상
-[![젬젬 시연](docs/demo/gemgem_demo.gif)](docs/demo/gemgem_demo.mp4)
+[![젬젬 시연](docs/demo/gemgem_chat.gif)](docs/demo/gemgem_demo.mp4)
 
-위 그림은 앞부분 12초입니다. 전체 영상(44초)은 [docs/demo/gemgem_demo.mp4](docs/demo/gemgem_demo.mp4)에서 볼 수 있습니다.
+위 그림은 젬젬과 대화하는 부분(18초)입니다. 추천 질문 버튼으로 종양 부피 변화를 묻고, 직접 입력한 질문에 진료지침을 인용해 답하고, 세포주 근거로 약물 후보를 정리합니다. 3D 보기와 CT 단면 보기까지 담은 전체 영상(44초)은 [docs/demo/gemgem_demo.mp4](docs/demo/gemgem_demo.mp4)에서 볼 수 있습니다.
 
 ### 3D 뷰어: 단면 자르기
 [![3D 뷰어 단면 자르기](docs/demo/gemgem_3d_viewer.gif)](docs/demo/gemgem_3d_viewer.mp4)
