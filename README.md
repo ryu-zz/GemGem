@@ -24,7 +24,7 @@
 > 연구 & 교육용 프로토타입이며 치료를 결정하거나 처방하지 않습니다...
 
 ## 시연 영상
-[![젬젬 시연](docs/demo/gemgem_demo.gif)](docs/demo/gemgem_demo.mp4)
+[![젬젬 시연](docs/demo/gemgem_chat.gif)](docs/demo/gemgem_demo.mp4)
 
 위 영상은 짧은 시연 버전입니다. 
 전체 44초 영상은 여기에서 확인할 수 있습니다. -> [docs/demo/gemgem_demo.mp4](docs/demo/gemgem_demo.mp4)
