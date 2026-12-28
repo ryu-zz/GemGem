@@ -92,6 +92,11 @@ CT 영상을 3D로 돌려 보면서 간과 종양의 위치를 확인할 수 있
 ### STEP 2. 약물 반응 데이터베이스: 약이 암세포에 주는 영향 예측
 
 **CellGemma**는 세포에 약을 넣었을 때 유전자가 어떻게 변하는지 예측하는 최신 AI 모델입니다.
+Google DeepMind가 2026년 12월 공개한 오픈 모델로, 약을 넣기 전 세포의 유전자 발현을 보고 약을 넣은 뒤의 변화를 예측합니다.
+
+> 📄 **논문:** [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) (Google DeepMind, 2026)  
+> 🔗 **모델:** [Google DeepMind 소개 페이지](https://deepmind.google/models/gemma/cellgemma/) · [Hugging Face (google/cellgemma-e4b)](https://huggingface.co/google/cellgemma-e4b) · [Google 블로그](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
+
 
 간암 세포주 **3종 × 약물 9종 × 농도 4단계 = 108가지 조건**을 실패 없이 모두 계산해 데이터베이스로 만들었습니다.
 - 약물: 간암 표적치료제 4종(Sorafenib, Lenvatinib 등) + TACE에 쓰는 항암제 5종(Doxorubicin, Cisplatin 등)
@@ -118,7 +123,7 @@ CT 영상을 3D로 돌려 보면서 간과 종양의 위치를 확인할 수 있
 | 분야 | 사용 기술 |
 |---|---|
 | **영상 AI** | nnU-Net v2 (ResEnc XL), MedNeXt, SwinUNETR, STU-Net, DenseUNet 2.5D, MedSAM (비교용) |
-| **약물 반응 AI** | CellGemma, GDSC · PRISM (실측 약물 반응 데이터) |
+| **약물 반응 AI** | [CellGemma](https://huggingface.co/google/cellgemma-e4b) ([논문](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf)), GDSC · PRISM (실측 약물 반응 데이터) |
 | **AI Agent** | Strands Agents, Amazon Bedrock (Claude, Titan Embeddings) |
 | **화면** | HTML · JavaScript, NiiVue (3D 의료영상 뷰어) |
 | **클라우드 (AWS)** | SageMaker (모델 학습), S3 (데이터 저장), Bedrock (AI 호출), EC2 (시연 서버) |
